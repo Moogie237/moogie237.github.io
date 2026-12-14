@@ -17,29 +17,27 @@
 /* med: 8D516B*/
 /* dark: 5B0128*/
 
+h1, h2, h3, h4, p, li {
+     font-family: Garamond, 'EB Garamond', 'Consolas', Georgia, serif;
+}
 h1 {
      font-size: 40px;
-     font-family: "Consolas";
 }
 
 h2 {
      font-size: 20px;
-     font-family: "Consolas";
 }
 
 h3 {
      font-size: 18px;
-     font-family: "Consolas";
 }
 
 h4 {
-     font-size: 16px;
-     font-family: "Consolas";
+     font-size: 18px;
 }
 
 p, li {
-     font-size: 14px;
-     font-family: "Consolas";
+     font-size: 16px;
 }
 
 html {
@@ -66,15 +64,17 @@ main {
      background-color: #B1A2B9; /*light*/
 }
 
-main p, li {
+main p, li, h3 {
      color: #2F0147; /*dark*/
+     padding: 0px 10px;
 }
 
-main h2 {
+main h1, h2 {
      color: #2f0147; /*dark*/
      background-color: #705180; /*mid*/
      text-align: center;
-     margin: 0;
+     margin: 0px;
+     padding: 5px;
 }
 
 table, th, td{
@@ -88,20 +88,22 @@ footer {
      color: #2F0147; /*dark*/
      text-align: center;
      padding: 10px 20px 10px 20px;
-     Font-family: "Consolas";
+     font-family: Garamond, 'EB Garamond', 'Consolas', Georgia, serif;
 }
 
 footer h2 {
      background-color: #705180; /*mid*/
-     margin: 0;
+     margin: 0px 200px;
+     padding: 10px;
 }
 
 /*title at top of screen*/
 .title {
-     padding: 20px;
+     padding: 20px 0px 10px 0px;
 }
 .title h1 {
-     margin: 0;
+     margin: 0px 200px;
+     padding: 10px;
 }
 
 /* The navbar container */
@@ -170,6 +172,12 @@ footer h2 {
      margin-bottom: 0;
 }
 
+.home h2, h3 {
+     color: #2F0147; /*dark*/
+     margin: 0;
+     margin-bottom: 5px;
+     margin-top: 5px;
+}
 .resume h3, h4{
      color: #2F0147; /*dark*/
      margin: 0;
@@ -183,4 +191,29 @@ footer h2 {
 .resume.block {
      display: block;
      overflow: auto;
+}
+
+.two-col-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+.two-col-table table, th, td {
+     border: 1px solid #B1A2B9; /*light*/
+}
+.two-col-table td {
+    padding: 0px 0px;
+    vertical-align: top;
+  }
+.two-col-table td:first-child {
+    text-align: left;
+  }
+.two-col-table td:last-child {
+    text-align: right;
+    width: 240px
+  }
+.two-col-table h3, h2 {
+     color: #2F0147; /*dark*/
 }
